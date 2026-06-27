@@ -1,0 +1,16 @@
+REPOSITORY YANG DISARANKAN
+A1_432022611015_TipTimeApp
+
+URL REPOSITORY
+https://github.com/masrezah/A1_432022611015_TipTimeApp.git
+
+PERINTAH PUSH DARI TERMINAL DI FOLDER PROYEK
+
+git remote add origin https://github.com/masrezah/A1_432022611015_TipTimeApp.git
+git branch -M main
+git push -u origin main
+
+JIKA MUNCUL PESAN "remote origin already exists"
+
+git remote set-url origin https://github.com/masrezah/A1_432022611015_TipTimeApp.git
+git push -u origin main

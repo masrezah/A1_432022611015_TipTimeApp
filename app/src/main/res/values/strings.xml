@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Tip Time</string>
+    <string name="screen_title">Hitung Tip Kustom</string>
+    <string name="screen_description">Masukkan jumlah tagihan dan persentase tip. Hasil diperbarui otomatis saat data berubah.</string>
+    <string name="bill_amount">Jumlah tagihan</string>
+    <string name="amount_helper">Gunakan angka tanpa pemisah ribuan</string>
+    <string name="amount_error">Jumlah tagihan harus lebih dari 0</string>
+    <string name="tip_percentage">Persentase tip</string>
+    <string name="tip_helper">Nilai yang diperbolehkan: 0 sampai 100</string>
+    <string name="tip_error">Persentase tip harus berada antara 0 dan 100</string>
+    <string name="round_up_tip">Bulatkan tip?</string>
+    <string name="round_up_description">Bulatkan hasil ke rupiah berikutnya</string>
+    <string name="tip_result_label">Jumlah tip</string>
+    <string name="reset">Reset</string>
+    <string name="done">Selesai</string>
+</resources>
